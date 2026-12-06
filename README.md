@@ -1,3 +1,3 @@
-# DevOps Lab 03 - Calculator 
+# DevOps Lab 03 - Simple Calculator 
 รันเทสด้วยคําสั่ง:python -m unittest -v
 ผู้จัดทํา : สหัสวัตร แก้วเมือง 
